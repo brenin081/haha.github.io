@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Surpresa 😎</title>
+</head>
+<body style="text-align:center; font-family:Arial; margin-top:50px;">
+
+  <button onclick="mostrarVideo()" style="font-size:20px; padding:15px;">
+    Clique e se surpreenda
+  </button>
+
+  <div id="videoContainer" style="display:none; margin-top:30px;">
+    <h2 style="color:red;">Calma Calabreso 😂</h2>
+
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <script>
+    function mostrarVideo() {
+      document.getElementById("videoContainer").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
